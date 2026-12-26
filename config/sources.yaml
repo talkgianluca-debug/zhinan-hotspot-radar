@@ -1,0 +1,124 @@
+# 统一多源采集配置（所有信源均已实测连通）
+# 琴姐的 Codex 或红日哥可随时增删条目，或把 enabled 设为 false 暂停某个信源。
+
+settings:
+  timezone: "Asia/Shanghai"
+  request_timeout_ms: 12000
+  max_items_per_source: 15
+  hangzhou_weather:
+    enabled: true
+    city_label: "杭州大转塘"
+    latitude: 30.15
+    longitude: 120.09
+
+# 1. 国内热榜 + 小红书历史趋势（支持小红书限流自动沿用缓存）
+hot_search_crawler:
+  enabled: true
+  url: "https://solarhell.github.io/hot-search-crawler/latest.json"
+  platforms:
+    - key: "xiaohongshu"
+      label: "小红书热榜"
+      category: "cn_hot"
+    - key: "douyin"
+      label: "抖音热点"
+      category: "cn_hot"
+    - key: "weibo"
+      label: "微博热搜"
+      category: "cn_hot"
+
+# 2. TrendRadar 同源全网热榜接口（NewsNow 公开端点）
+newsnow_sources:
+  - id: "zhihu"
+    label: "知乎热榜"
+    category: "cn_hot"
+    enabled: true
+  - id: "toutiao"
+    label: "今日头条"
+    category: "cn_hot"
+    enabled: true
+  - id: "bilibili-hot-search"
+    label: "B站热搜"
+    category: "cn_hot"
+    enabled: true
+  - id: "baidu"
+    label: "百度热搜"
+    category: "cn_hot"
+    enabled: true
+  - id: "cls-hot"
+    label: "财联社热门"
+    category: "global_biz_ai"
+    enabled: true
+  - id: "wallstreetcn-hot"
+    label: "华尔街见闻"
+    category: "global_biz_ai"
+    enabled: true
+
+# 3. RSS 与 Google News 专题检索（覆盖吉尔吉斯斯坦基建出海、女性成长、东方健康、全球视野）
+rss_sources:
+  # --- 🚧 中亚 & 吉尔吉斯斯坦道路基建出海专项 ---
+  - id: "kg_24kg"
+    label: "24.kg（吉尔吉斯斯坦头条）"
+    category: "central_asia_infra"
+    lang: "ru"
+    url: "https://24.kg/rss/"
+    enabled: true
+  - id: "kg_kabar_en"
+    label: "Kabar 国家通讯社（英文）"
+    category: "central_asia_infra"
+    lang: "en"
+    url: "https://en.kabar.kg/rss/"
+    enabled: true
+  - id: "gnews_kg_infra_en"
+    label: "中亚道路基建与中吉合作（英文聚合）"
+    category: "central_asia_infra"
+    lang: "en"
+    url: "https://news.google.com/rss/search?q=(Kyrgyzstan+road+OR+highway+OR+infrastructure+OR+railway+OR+construction)+China+when:30d&hl=en-US&gl=US&ceid=US:en"
+    enabled: true
+  - id: "gnews_kg_infra_zh"
+    label: "吉尔吉斯斯坦公路/基建/中吉乌（中文聚合）"
+    category: "central_asia_infra"
+    lang: "zh"
+    url: "https://news.google.com/rss/search?q=(%E5%90%89%E5%B0%94%E5%90%89%E6%96%AF%E6%96%AF%E5%9D%A6+%E5%85%AC%E8%B7%AF+OR+%E5%9F%BA%E5%BB%BA+OR+%E4%B8%AD%E5%90%89%E4%B9%8C+OR+%E9%81%93%E8%B7%AF%E6%96%BD%E5%B7%A5)+when:30d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    enabled: true
+
+  # --- 🌸 女性成长与商业力量 ---
+  - id: "gnews_women_growth_zh"
+    label: "女性成长与创业动态（中文聚合）"
+    category: "women_growth"
+    lang: "zh"
+    url: "https://news.google.com/rss/search?q=(%E5%A5%B3%E6%80%A7%E6%88%90%E9%95%BF+OR+%E5%A5%B3%E6%80%A7%E5%88%9B%E4%B8%9A+OR+%E7%8B%AC%E7%AB%8B%E5%A5%B3%E6%80%A7)+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    enabled: true
+
+  # --- 🌿 东方健康美学 & 海外前沿健康 ---
+  - id: "gnews_tcm_health_zh"
+    label: "中医养生/抗衰/睡眠健康（中文聚合）"
+    category: "health_aesthetics"
+    lang: "zh"
+    url: "https://news.google.com/rss/search?q=(%E4%B8%AD%E5%8C%BB%E5%85%BB%E7%94%9F+OR+%E6%8A%97%E8%A1%B0+OR+%E7%9D%A1%E7%9C%A0+%E6%B0%94%E8%A1%80)+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    enabled: true
+  - id: "bbc_health"
+    label: "BBC Health（海外健康趋势）"
+    category: "health_aesthetics"
+    lang: "en"
+    url: "https://feeds.bbci.co.uk/news/health/rss.xml"
+    enabled: true
+
+  # --- 🌍 全球大事 & 商业/AI 前沿 ---
+  - id: "bbc_world"
+    label: "BBC World（全球大事）"
+    category: "global_biz_ai"
+    lang: "en"
+    url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+    enabled: true
+  - id: "google_trends_us"
+    label: "Google Trends 美国实时热搜"
+    category: "global_biz_ai"
+    lang: "en"
+    url: "https://trends.google.com/trending/rss?geo=US"
+    enabled: true
+  - id: "hacker_news"
+    label: "Hacker News（AI与科技前沿）"
+    category: "global_biz_ai"
+    lang: "en"
+    url: "https://hnrss.org/frontpage"
+    enabled: true

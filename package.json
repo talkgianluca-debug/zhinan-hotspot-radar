@@ -1,0 +1,17 @@
+{
+  "name": "zhinan-hotspot-radar",
+  "version": "1.0.0",
+  "description": "红日哥 & 琴姐统一全球热点雷达（GitHub Actions 零服务器版 · 含吉尔吉斯斯坦基建出海专项、女性成长、东方健康美学与拍摄建议）",
+  "type": "module",
+  "scripts": {
+    "radar": "node src/run-radar.mjs",
+    "radar:dry": "DRY_RUN_NO_AI=1 node src/run-radar.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.1",
+    "js-yaml": "^4.1.0"
+  }
+}

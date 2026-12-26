@@ -1,0 +1,52 @@
+name: Zhinan Hotspot Radar (Daily Auto Run)
+
+on:
+  schedule:
+    # 北京时间 08:00 (UTC 00:00) - 全球早报 + 隔夜中亚与海外动态
+    - cron: '0 0 * * *'
+    # 北京时间 12:30 (UTC 04:30) - 午间国内外突发与小红书热点
+    - cron: '30 4 * * *'
+    # 北京时间 21:30 (UTC 13:30) - 晚间复盘与明日拍摄选题
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Run hotspot radar
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          AI_MODEL: ${{ vars.AI_MODEL || '' }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || '' }}
+          PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: npm run radar
+
+      - name: Commit updated radar outputs & cache
+        run: |
+          git config user.name "zhinan-radar-bot"
+          git config user.email "bot@zhinan-radar.local"
+          git add docs/ data/cache.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(radar): update hotspot radar ($(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M CST'))"
+            git push
+          fi
