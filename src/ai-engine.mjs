@@ -1,27 +1,33 @@
 const PROVIDER_PRESETS = {
   gemini: {
     baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
-    defaultModel: 'gemini-2.5-flash',
+    defaultModel: 'gemini-3.5-flash-lite',
+    fallbackModels: ['gemini-2.5-flash-lite', 'gemini-3-flash-preview', 'gemini-2.0-flash'],
   },
   openai: {
     baseUrl: 'https://api.openai.com/v1/chat/completions',
     defaultModel: 'gpt-4.1-mini',
+    fallbackModels: ['gpt-4o-mini'],
   },
   deepseek: {
     baseUrl: 'https://api.deepseek.com/chat/completions',
     defaultModel: 'deepseek-chat',
+    fallbackModels: [],
   },
   siliconflow: {
     baseUrl: 'https://api.siliconflow.cn/v1/chat/completions',
     defaultModel: 'Qwen/Qwen2.5-72B-Instruct',
+    fallbackModels: [],
   },
   zhipu: {
     baseUrl: 'https://open.bigmodel.cn/api/paas/v4/chat/completions',
     defaultModel: 'glm-4-flash',
+    fallbackModels: [],
   },
   openrouter: {
     baseUrl: 'https://openrouter.ai/api/v1/chat/completions',
     defaultModel: 'google/gemini-2.5-flash',
+    fallbackModels: [],
   },
 };
 
@@ -296,7 +302,8 @@ export async function analyzeWithAi({
   const provider = (process.env.AI_PROVIDER || (process.env.GEMINI_API_KEY ? 'gemini' : 'openai')).toLowerCase();
   const preset = PROVIDER_PRESETS[provider] || PROVIDER_PRESETS.openai;
   const baseUrl = process.env.AI_BASE_URL || preset.baseUrl;
-  const model = process.env.AI_MODEL || preset.defaultModel;
+  const primaryModel = process.env.AI_MODEL || preset.defaultModel;
+  const modelsToTry = [...new Set([primaryModel, ...(preset.fallbackModels || [])])];
 
   const userPayload = buildUserPayload({
     candidates,
@@ -306,50 +313,56 @@ export async function analyzeWithAi({
     generatedAtLabel,
   });
 
-  try {
-    const res = await fetch(baseUrl, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${apiKey}`,
-      },
-      body: JSON.stringify({
-        model,
-        temperature: 0.4,
-        messages: [
-          { role: 'system', content: promptTemplate },
-          {
-            role: 'user',
-            content: `以下是今日采集并初筛后的多平台热点数据，请严格按系统要求输出完整中文 JSON：\n\n${userPayload}`,
-          },
-        ],
-      }),
-    });
+  let lastErr = null;
+  for (const model of modelsToTry) {
+    try {
+      const res = await fetch(baseUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model,
+          temperature: 0.4,
+          messages: [
+            { role: 'system', content: promptTemplate },
+            {
+              role: 'user',
+              content: `以下是今日采集并初筛后的多平台热点数据，请严格按系统要求输出完整中文 JSON：\n\n${userPayload}`,
+            },
+          ],
+        }),
+      });
 
-    if (!res.ok) {
-      const errText = await res.text().catch(() => '');
-      throw new Error(`AI API HTTP ${res.status}: ${errText.slice(0, 200)}`);
+      if (!res.ok) {
+        const errText = await res.text().catch(() => '');
+        throw new Error(`AI API HTTP ${res.status} (${model}): ${errText.slice(0, 200)}`);
+      }
+
+      const json = await res.json();
+      const content = json?.choices?.[0]?.message?.content;
+      const parsed = parseJsonFromResponse(content);
+
+      return {
+        mode: 'ai',
+        modeNote: `${provider} / ${model}`,
+        headline: parsed.headline || '红日哥 & 琴姐全球热点雷达',
+        hongrige_brief: Array.isArray(parsed.hongrige_brief) ? parsed.hongrige_brief : [],
+        qinjie_top_picks: Array.isArray(parsed.qinjie_top_picks) ? parsed.qinjie_top_picks : [],
+        sections: parsed.sections || {},
+      };
+    } catch (err) {
+      lastErr = err;
+      console.warn(`[AI Engine] 模型 ${model} 调用失败，尝试下一个候选模型: ${err.message}`);
     }
-
-    const json = await res.json();
-    const content = json?.choices?.[0]?.message?.content;
-    const parsed = parseJsonFromResponse(content);
-
-    return {
-      mode: 'ai',
-      modeNote: `${provider} / ${model}`,
-      headline: parsed.headline || '红日哥 & 琴姐全球热点雷达',
-      hongrige_brief: Array.isArray(parsed.hongrige_brief) ? parsed.hongrige_brief : [],
-      qinjie_top_picks: Array.isArray(parsed.qinjie_top_picks) ? parsed.qinjie_top_picks : [],
-      sections: parsed.sections || {},
-    };
-  } catch (err) {
-    console.warn(`[AI Engine] 调用失败，自动降级为规则模式: ${err.message}`);
-    return runRuleFallback({
-      candidates,
-      localContext,
-      qinjiePersona,
-      reason: `AI 接口暂时异常已自动兜底（${err.message.slice(0, 80)}）`,
-    });
   }
+
+  console.warn(`[AI Engine] 所有模型调用失败，自动降级为规则模式: ${lastErr?.message}`);
+  return runRuleFallback({
+    candidates,
+    localContext,
+    qinjiePersona,
+    reason: `AI 接口暂时异常已自动兜底（${String(lastErr?.message || '').slice(0, 80)}）`,
+  });
 }

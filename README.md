@@ -28,7 +28,7 @@
 ### 第 3 步：填入 1 个 AI API Key（支持免费 Gemini，也可以随时换 DeepSeek/OpenAI）
 > 即使暂时不填 Key，系统也会自动用「零 Key 规则模式」照常抓取全网热榜与中亚新闻并更新网页，方便直接给 ChatGPT Plus 读取。填上免费 Key 后，网页和 Muse 简报会自动升级为**全中文翻译 + AI 定制拍摄脚本**。
 
-1. 推荐免费白嫖方案：**Google Gemini 2.5 Flash 免费 API**
+1. 推荐免费白嫖方案：**Google Gemini 3.5 Flash Lite 免费 API**
    - 打开 [Google AI Studio](https://aistudio.google.com/apikey) 登录 Google 账号 → 点击 **Create API key** 复制 Key（免费额度对每天 3 次汇总调用绰绰有余）。
 2. 回到 GitHub 仓库 → **Settings** → **Secrets and variables** → **Actions** → 点击 **New repository secret**：
    - Name 填：`AI_API_KEY`
