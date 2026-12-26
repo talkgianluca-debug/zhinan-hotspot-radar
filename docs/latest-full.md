@@ -1,7 +1,10 @@
 # 红日哥 & 琴姐统一全球热点雷达（完整全景版 · 专供 ChatGPT / Codex 深度解读）
 
-- **更新时间（北京时间）**：2026-12-26 16:23
-- **处理引擎**：规则预筛（本地试跑模式（未消耗 AI 额度））
+- **更新时间（北京时间）**：2026-12-26 16:35
+- **处理引擎**：规则预筛（AI 接口暂时异常已自动兜底（AI API HTTP 404: [{
+  "error": {
+    "code": 404,
+    "message": "This model mod））
 - **杭州气候与节气**：杭州大转塘今日 -3~5°C（未来5日 -4~13°C，最高降水概率 20%） ｜ 距小寒还有 10 天（1月5日）：全年最冷时段开启，适合聊温阳祛寒、督脉灸与冬季藏精
 
 > **给 ChatGPT 的直接阅读指令**：琴姐是杭州高端东方美学中医馆「御仁堂」主理人，同时经营建筑公司、筹备年后赴吉尔吉斯斯坦做道路施工与基建出海项目。请结合她「柔（女性成长+东方健康美学）× 刚（硬核中亚修路基建出海+全球视野）」的立体 IP 定位，若下方仍有英文/俄文标题请先准确翻译为中文，并按她的需求输出 60-90 秒可直接开拍的口播逐字稿与分镜建议（注意中医不承诺疗效、国际话题不碰敏感内政）。
@@ -91,7 +94,10 @@
 
 - 中亚道路基建专项已抓取 18 条吉尔吉斯斯坦及中吉乌相关动态，适合作为琴姐年后出海考察的信息差素材。
 - 国内与小红书/抖音/微博/知乎等热榜已完成去重清洗，已按琴姐立体人设自动过滤纯娱乐与电竞噪点。
-- 当前为免费零 Key 规则预筛模式（本地试跑模式（未消耗 AI 额度））；配置 Gemini 免费 API Key 后将自动启用全中文翻译与定制化拍摄脚本，也可直接把本页 latest-full.md 链接喂给 ChatGPT Plus 定时任务精编。
+- 当前为免费零 Key 规则预筛模式（AI 接口暂时异常已自动兜底（AI API HTTP 404: [{
+  "error": {
+    "code": 404,
+    "message": "This model mod））；配置 Gemini 免费 API Key 后将自动启用全中文翻译与定制化拍摄脚本，也可直接把本页 latest-full.md 链接喂给 ChatGPT Plus 定时任务精编。
 
 ---
 
@@ -128,12 +134,12 @@
   - 戴比尔斯投资10.6万兰特，助力博茨瓦纳女性创业者发展 Mining Review Africa
 - **佳晶远离消耗自己的人 奔赴新生引女性成长热议 - 微博** `女性成长`（女性成长与创业动态（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE42NzNRd2FwNkxfOVZYTlU1OTNpYUx2Q1JidThTV0QwQTY0Z21KRk9sY1BMdnV6a0JpWlVTaHdqa1FGZURaU0RmTm5OMVAtc3VvTVE1aEJ2MFN0RUVxbm5aQkhfYWRPdGhH?oc=5)
   - 佳晶远离消耗自己的人 奔赴新生引女性成长热议 微博
-- **打拳的过来看看，什么是独立女性 - 网易新闻客户端** `女性成长`（女性成长与创业动态（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYk0wUlJTVU1BNXVINGItcHQ1WE5JWk80S0YtcjhjcmhmWXhFdDZoODRyaTdHMnBKWnZxclcwR3dRSkk0ZkN3cDBVZ3ZPRlI2d3RhemwwZUhiLUdNdndNVklSMUpkMjQ?oc=5)
-  - 打拳的过来看看，什么是独立女性 网易新闻客户端
-- **黄油业界的「独立女性」，拼尽全力切割「肮脏」过往只想洗白上岸？ - News.QQ.com** `女性成长`（女性成长与创业动态（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvUmhuUlhsaHlMT216Tm40ZzJFb214Wl83YU1SSlN0WUFEcVRsYXNnSlhyMHRjTnp3WHVzWUJsYlhBa2JVTW5nb3ZQT1g1QXluRDZxanV3?oc=5)
-  - 黄油业界的「独立女性」，拼尽全力切割「肮脏」过往只想洗白上岸？ News.QQ.com
 - **陈孝云参加世界影响力女性东盟国际高峰论坛暨数字贸易峰会并作主旨报告 - 新华丝路** `女性成长`（女性成长与创业动态（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tQ3RnbFJmNHVfZHNFUEI2SFJOWHFMSGRVeHBnUUJUVFMwWlg0bnRuaEJuWTk3clQyRFVqOVV6MWF0dmZtbU9UcTc4dXVPVWNRb3RLZm53TFM?oc=5)
   - 陈孝云参加世界影响力女性东盟国际高峰论坛暨数字贸易峰会并作主旨报告 新华丝路
+- **RMC：因少女闯入球场，伊朗足协禁止德黑兰独立女球迷入场观赛1场 - 直播吧手机版** `女性成长`（女性成长与创业动态（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiekFVX3lxTE04ZnRLN25zRGg1d0V4LXYzTGpPNjZabEhucEk3aDJ3OHlMc0MzWEpyYUNDdTFPWXdzZ3lRRGhOSkdDMmMta29lZC1XaUtLdFc1U1pMbDlZb2RMRFFhWmlweHl3UWFabWdNNVlrQXcxUC1ZbGZXWXFneGxB?oc=5)
+  - RMC：因少女闯入球场，伊朗足协禁止德黑兰独立女球迷入场观赛1场 直播吧手机版
+- **为了不被当成精神病，我硬装独立女强人三年|小静静推书|任何书|妈宝男|宝宝病_新浪新闻 - 新浪网** `女性成长`（女性成长与创业动态（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKalFJV3ZHNTRvUkJVMHYteDlYeWktZ2RsWU80MmROVTkyWE5EWVFIZW5PLVlaWkdRbXBaRzNFakNfa283el9sNTNZcGo5RmJ6UEtETi12QmxjX0ZpWXlOOEtDMA?oc=5)
+  - 为了不被当成精神病，我硬装独立女强人三年|小静静推书|任何书|妈宝男|宝宝病_新浪新闻 新浪网
 
 ### 🌿 东方健康美学与节气气候（8 条）
 
@@ -145,33 +151,33 @@
   - 《健康大讲堂》专栏——大雪节气心血管疾病中医养生 凤凰网
 - **冬至进九第一天，中医把脉提醒：男人这时候别泄精，养一养身体|中医养生|冬至_新浪新闻 - 手机新浪网** `健康美学`（中医养生/抗衰/睡眠健康（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iLXNjSEpjWDRiYmlSXzhadF83SDBvNXRWMUU5QW02Zlh3clN4c2x3dHJ4dFVOOGNKa19ncUF6MHZ4QVBwdW5sNHBJM29OVl9IMHpZN2JLSHN1TEhSVEJFT2drYw?oc=5)
   - 冬至进九第一天，中医把脉提醒：男人这时候别泄精，养一养身体|中医养生|冬至_新浪新闻 手机新浪网
-- **天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏 - 杭州网** `健康美学`（中医养生/抗衰/睡眠健康（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDg0RW1KUmU1Q0xvNmd6S2Y0VjBfb3ZJVmwyelJIRnNPTVNwQ3pqY0xoQkhQX2hsSkZpS1JtbzdEZ0NjTk9qVTV1YzVRZWM4Yjg3VnF4bzI2UkFEVlpQT2JjSUM3MUZmUThGaWcweFZmMFNYR2V3ZzZldkhubjRQQg?oc=5)
-  - 天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏 杭州网
 - **At least 14 elderly killed in retirement home fire in southern Brazil** `跨平台热点`（BBC Health（海外健康趋势） / BBC World（全球大事）） — [查看原文](https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss)
   - A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.
 - **气血固本口服液入选OTC年度调研报告 - 经济参考报** `健康美学`（中医养生/抗衰/睡眠健康（中文聚合）） — [查看原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxQOWJEMWhUdk55ZnZ3MDVVQzd6NnJHVzU1dmZNWmdhZlk5UkpHX3B0UkVha18zYzZGQmxRS2xWbFd5d3NqZFZMQkhuWXp1SmlpTFF1ZUNkNVM0aTJKdUlXZWs1YktTTWdZZV9GTEVKWTZ1aC11d3NaX2dBX3ZuWkR0MA?oc=5)
   - 气血固本口服液入选OTC年度调研报告 经济参考报
 - **What it's like to work the Christmas shift - by those on the NHS front line** `健康美学`（BBC Health（海外健康趋势）） — [查看原文](https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss)
   - We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
+- **The doctor taking on India's healthcare giants to save children** `健康美学`（BBC Health（海外健康趋势）） — [查看原文](https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss)
+  - An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
 
 ### 🇨🇳 国内全网热点（含小红书）（8 条）
 
 - **豆包反复提醒男子就医查出颅内出血** `热`（微博热搜 / 今日头条） — [查看原文](https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23)
   - 来源：微博热搜 / 今日头条
+- **毛主席孙媳诵读“我失杨花君失柳”** `跨平台热点`（今日头条 / 百度热搜） — [查看原文](https://www.toutiao.com/trending/7723414256725672458/)
+  - 来源：今日头条 / 百度热搜
+- **一个综艺咋闹成这样了** `新`（微博热搜 / 百度热搜） — [查看原文](https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23)
+  - 来源：微博热搜 / 百度热搜
 - **惠民生增后劲** `国内热榜`（抖音热点） — [查看原文](https://www.douyin.com/search/%E6%83%A0%E6%B0%91%E7%94%9F%E5%A2%9E%E5%90%8E%E5%8A%B2)
   - 来源：抖音热点
 - **你失约的威海我替你去了** `国内热榜`（抖音热点） — [查看原文](https://www.douyin.com/search/%E4%BD%A0%E5%A4%B1%E7%BA%A6%E7%9A%84%E5%A8%81%E6%B5%B7%E6%88%91%E6%9B%BF%E4%BD%A0%E5%8E%BB%E4%BA%86)
   - 来源：抖音热点
+- **美国一AI公司囤了850吨实体书** `国内热榜`（微博热搜） — [查看原文](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23)
+  - 来源：微博热搜
 - **财政加码投资于人厚植民生福祉** `新`（微博热搜） — [查看原文](https://s.weibo.com/weibo?q=%23%E8%B4%A2%E6%94%BF%E5%8A%A0%E7%A0%81%E6%8A%95%E8%B5%84%E4%BA%8E%E4%BA%BA%E5%8E%9A%E6%A4%8D%E6%B0%91%E7%94%9F%E7%A6%8F%E7%A5%89%23)
   - 来源：微博热搜
 - **厉娜还在跨晚许飞已经在春晚了** `国内热榜`（微博热搜） — [查看原文](https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E8%BF%98%E5%9C%A8%E8%B7%A8%E6%99%9A%E8%AE%B8%E9%A3%9E%E5%B7%B2%E7%BB%8F%E5%9C%A8%E6%98%A5%E6%99%9A%E4%BA%86)
   - 来源：微博热搜
-- **美国一AI公司囤了850吨实体书** `国内热榜`（微博热搜） — [查看原文](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23)
-  - 来源：微博热搜
-- **SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？** `国内热榜`（知乎热榜） — [查看原文](https://www.zhihu.com/question/2119833953964253442)
-  - 来源：知乎热榜
-- **麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？** `国内热榜`（知乎热榜） — [查看原文](https://www.zhihu.com/question/2120075837743685781)
-  - 来源：知乎热榜
 
 ### 🌍 全球大事与商业 AI 前沿（8 条）
 

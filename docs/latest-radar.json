@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_beijing": "2026-12-26 16:23",
-  "generated_at_iso": "2026-12-26T08:23:04.656Z",
+  "generated_at_beijing": "2026-12-26 16:35",
+  "generated_at_iso": "2026-12-26T08:35:32.794Z",
   "mode": "rule_fallback",
-  "mode_note": "本地试跑模式（未消耗 AI 额度）",
+  "mode_note": "AI 接口暂时异常已自动兜底（AI API HTTP 404: [{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model mod）",
   "local_context": {
     "solarTerm": {
       "name": "小寒",
@@ -27,7 +27,7 @@
   "hongrige_brief": [
     "中亚道路基建专项已抓取 18 条吉尔吉斯斯坦及中吉乌相关动态，适合作为琴姐年后出海考察的信息差素材。",
     "国内与小红书/抖音/微博/知乎等热榜已完成去重清洗，已按琴姐立体人设自动过滤纯娱乐与电竞噪点。",
-    "当前为免费零 Key 规则预筛模式（本地试跑模式（未消耗 AI 额度））；配置 Gemini 免费 API Key 后将自动启用全中文翻译与定制化拍摄脚本，也可直接把本页 latest-full.md 链接喂给 ChatGPT Plus 定时任务精编。"
+    "当前为免费零 Key 规则预筛模式（AI 接口暂时异常已自动兜底（AI API HTTP 404: [{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model mod））；配置 Gemini 免费 API Key 后将自动启用全中文翻译与定制化拍摄脚本，也可直接把本页 latest-full.md 链接喂给 ChatGPT Plus 定时任务精编。"
   ],
   "qinjie_top_picks": [
     {
@@ -245,27 +245,27 @@
         "tag": "女性成长"
       },
       {
-        "title": "打拳的过来看看，什么是独立女性 - 网易新闻客户端",
-        "original_title": "",
-        "summary": "打拳的过来看看，什么是独立女性 网易新闻客户端",
-        "source": "女性成长与创业动态（中文聚合）",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYk0wUlJTVU1BNXVINGItcHQ1WE5JWk80S0YtcjhjcmhmWXhFdDZoODRyaTdHMnBKWnZxclcwR3dRSkk0ZkN3cDBVZ3ZPRlI2d3RhemwwZUhiLUdNdndNVklSMUpkMjQ?oc=5",
-        "tag": "女性成长"
-      },
-      {
-        "title": "黄油业界的「独立女性」，拼尽全力切割「肮脏」过往只想洗白上岸？ - News.QQ.com",
-        "original_title": "",
-        "summary": "黄油业界的「独立女性」，拼尽全力切割「肮脏」过往只想洗白上岸？ News.QQ.com",
-        "source": "女性成长与创业动态（中文聚合）",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvUmhuUlhsaHlMT216Tm40ZzJFb214Wl83YU1SSlN0WUFEcVRsYXNnSlhyMHRjTnp3WHVzWUJsYlhBa2JVTW5nb3ZQT1g1QXluRDZxanV3?oc=5",
-        "tag": "女性成长"
-      },
-      {
         "title": "陈孝云参加世界影响力女性东盟国际高峰论坛暨数字贸易峰会并作主旨报告 - 新华丝路",
         "original_title": "",
         "summary": "陈孝云参加世界影响力女性东盟国际高峰论坛暨数字贸易峰会并作主旨报告 新华丝路",
         "source": "女性成长与创业动态（中文聚合）",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tQ3RnbFJmNHVfZHNFUEI2SFJOWHFMSGRVeHBnUUJUVFMwWlg0bnRuaEJuWTk3clQyRFVqOVV6MWF0dmZtbU9UcTc4dXVPVWNRb3RLZm53TFM?oc=5",
+        "tag": "女性成长"
+      },
+      {
+        "title": "RMC：因少女闯入球场，伊朗足协禁止德黑兰独立女球迷入场观赛1场 - 直播吧手机版",
+        "original_title": "",
+        "summary": "RMC：因少女闯入球场，伊朗足协禁止德黑兰独立女球迷入场观赛1场 直播吧手机版",
+        "source": "女性成长与创业动态（中文聚合）",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04ZnRLN25zRGg1d0V4LXYzTGpPNjZabEhucEk3aDJ3OHlMc0MzWEpyYUNDdTFPWXdzZ3lRRGhOSkdDMmMta29lZC1XaUtLdFc1U1pMbDlZb2RMRFFhWmlweHl3UWFabWdNNVlrQXcxUC1ZbGZXWXFneGxB?oc=5",
+        "tag": "女性成长"
+      },
+      {
+        "title": "为了不被当成精神病，我硬装独立女强人三年|小静静推书|任何书|妈宝男|宝宝病_新浪新闻 - 新浪网",
+        "original_title": "",
+        "summary": "为了不被当成精神病，我硬装独立女强人三年|小静静推书|任何书|妈宝男|宝宝病_新浪新闻 新浪网",
+        "source": "女性成长与创业动态（中文聚合）",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKalFJV3ZHNTRvUkJVMHYteDlYeWktZ2RsWU80MmROVTkyWE5EWVFIZW5PLVlaWkdRbXBaRzNFakNfa283el9sNTNZcGo5RmJ6UEtETi12QmxjX0ZpWXlOOEtDMA?oc=5",
         "tag": "女性成长"
       }
     ],
@@ -303,14 +303,6 @@
         "tag": "健康美学"
       },
       {
-        "title": "天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏 - 杭州网",
-        "original_title": "",
-        "summary": "天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏 杭州网",
-        "source": "中医养生/抗衰/睡眠健康（中文聚合）",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDg0RW1KUmU1Q0xvNmd6S2Y0VjBfb3ZJVmwyelJIRnNPTVNwQ3pqY0xoQkhQX2hsSkZpS1JtbzdEZ0NjTk9qVTV1YzVRZWM4Yjg3VnF4bzI2UkFEVlpQT2JjSUM3MUZmUThGaWcweFZmMFNYR2V3ZzZldkhubjRQQg?oc=5",
-        "tag": "健康美学"
-      },
-      {
         "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
         "original_title": "At least 14 elderly killed in retirement home fire in southern Brazil",
         "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
@@ -333,6 +325,14 @@
         "source": "BBC Health（海外健康趋势）",
         "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
         "tag": "健康美学"
+      },
+      {
+        "title": "The doctor taking on India's healthcare giants to save children",
+        "original_title": "The doctor taking on India's healthcare giants to save children",
+        "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+        "source": "BBC Health（海外健康趋势）",
+        "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+        "tag": "健康美学"
       }
     ],
     "cn_hot": [
@@ -343,6 +343,22 @@
         "source": "微博热搜 / 今日头条",
         "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23",
         "tag": "热"
+      },
+      {
+        "title": "毛主席孙媳诵读“我失杨花君失柳”",
+        "original_title": "",
+        "summary": "来源：今日头条 / 百度热搜",
+        "source": "今日头条 / 百度热搜",
+        "url": "https://www.toutiao.com/trending/7723414256725672458/",
+        "tag": "跨平台热点"
+      },
+      {
+        "title": "一个综艺咋闹成这样了",
+        "original_title": "",
+        "summary": "来源：微博热搜 / 百度热搜",
+        "source": "微博热搜 / 百度热搜",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23",
+        "tag": "新"
       },
       {
         "title": "惠民生增后劲",
@@ -361,6 +377,14 @@
         "tag": "国内热榜"
       },
       {
+        "title": "美国一AI公司囤了850吨实体书",
+        "original_title": "",
+        "summary": "来源：微博热搜",
+        "source": "微博热搜",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23",
+        "tag": "国内热榜"
+      },
+      {
         "title": "财政加码投资于人厚植民生福祉",
         "original_title": "",
         "summary": "来源：微博热搜",
@@ -374,30 +398,6 @@
         "summary": "来源：微博热搜",
         "source": "微博热搜",
         "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E8%BF%98%E5%9C%A8%E8%B7%A8%E6%99%9A%E8%AE%B8%E9%A3%9E%E5%B7%B2%E7%BB%8F%E5%9C%A8%E6%98%A5%E6%99%9A%E4%BA%86",
-        "tag": "国内热榜"
-      },
-      {
-        "title": "美国一AI公司囤了850吨实体书",
-        "original_title": "",
-        "summary": "来源：微博热搜",
-        "source": "微博热搜",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23",
-        "tag": "国内热榜"
-      },
-      {
-        "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
-        "original_title": "",
-        "summary": "来源：知乎热榜",
-        "source": "知乎热榜",
-        "url": "https://www.zhihu.com/question/2119833953964253442",
-        "tag": "国内热榜"
-      },
-      {
-        "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
-        "original_title": "",
-        "summary": "来源：知乎热榜",
-        "source": "知乎热榜",
-        "url": "https://www.zhihu.com/question/2120075837743685781",
         "tag": "国内热榜"
       }
     ],

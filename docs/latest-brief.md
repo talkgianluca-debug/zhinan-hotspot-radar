@@ -1,4 +1,4 @@
-# 📡 红日哥 & 琴姐全球热点雷达｜2026-12-26 16:23
+# 📡 红日哥 & 琴姐全球热点雷达｜2026-12-26 16:35
 
 > **今日总览**：红日哥 & 琴姐全球热点全景（规则预筛版 · 可直接发给 ChatGPT Plus 深度精编）
 > **杭州/节气**：杭州大转塘今日 -3~5°C（未来5日 -4~13°C，最高降水概率 20%） ｜ 距小寒还有 10 天（1月5日）：全年最冷时段开启，适合聊温阳祛寒、督脉灸与冬季藏精
@@ -57,9 +57,15 @@
 ## 🧭 红日哥操盘 & 信息差快评
 - 中亚道路基建专项已抓取 18 条吉尔吉斯斯坦及中吉乌相关动态，适合作为琴姐年后出海考察的信息差素材。
 - 国内与小红书/抖音/微博/知乎等热榜已完成去重清洗，已按琴姐立体人设自动过滤纯娱乐与电竞噪点。
-- 当前为免费零 Key 规则预筛模式（本地试跑模式（未消耗 AI 额度））；配置 Gemini 免费 API Key 后将自动启用全中文翻译与定制化拍摄脚本，也可直接把本页 latest-full.md 链接喂给 ChatGPT Plus 定时任务精编。
+- 当前为免费零 Key 规则预筛模式（AI 接口暂时异常已自动兜底（AI API HTTP 404: [{
+  "error": {
+    "code": 404,
+    "message": "This model mod））；配置 Gemini 免费 API Key 后将自动启用全中文翻译与定制化拍摄脚本，也可直接把本页 latest-full.md 链接喂给 ChatGPT Plus 定时任务精编。
 
 ## 🚧 吉尔吉斯斯坦 & 中亚基建速递（前3条）
 - **Beyond Infrastructure: How the China–Kyrgyzstan–Uzbekistan Railway Could Reshape Eurasian Geopolitics - The Geopolitics**（中亚道路基建与中吉合作（英文聚合）） https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXdQa3M3NEt1ZzFXZllmSU52cmlqQk1oQmtBTWpleUxMRDd1eXg5QVUyY1VWV0RKb2pnaTY4MUdKNGozejUzYTdoTFlINV9BMXpBeEU5cU04bGhtYjJjNnVJMkk0RW1BTGJmaEhfQWdBWFlOSnoydGlaUG42RVRTS21rLVNGVWxyTTRhREt6aGxybWxaajN1aDdvblBqTktKRzBLUlFzWVBKcWRwejhsZTFmRm5yckt2SXlmLWdyVTRWVTRkcllZ?oc=5
 - **China and Central Asia Back Middle Corridor and New Railway Through Kyrgyzstan - The Times Of Central Asia**（中亚道路基建与中吉合作（英文聚合）） https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHhQVXJFY0dlMHdSVnMzSXViYWtBQ2xLN2lmOGhmSlZXUXkzVmVDdjI1c1pRMERDYXJTZEJOVm1yNGJmRHVrYlQxaG04aUsxcHV2LUJ0V0hMSV9BbV9oYm1nTzRhWHotWHN3cGh4b3oyZW5kVGZJR19zNnFSQ1BwLW9NdkdRTW5TclNXWGl3c21wdzIzR0FXWHFBZ2xtcFVE?oc=5
 - **吉尔吉斯斯坦用中转贸易收入修中吉乌铁路，内陆国要换通道，这条线能带来什么 - QQ News**（吉尔吉斯斯坦公路/基建/中吉乌（中文聚合）） https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YbmFDYmZ2YkJFVi1PNmRYN0RLVUVjelZFVW9jZ05NVzFlTnFXYUl4UFJUZmRNTEtIckVKLU5FUmlLWk4zaHN4M1VrdVJ0U3BTai12Wkh3?oc=5
+
+👉 **完整全景网页看板（含 5 大板块）**：https://talkgianluca-debug.github.io/zhinan-hotspot-radar/
+👉 **发给 ChatGPT 写逐字稿专用链接**：https://talkgianluca-debug.github.io/zhinan-hotspot-radar/latest-full.md
