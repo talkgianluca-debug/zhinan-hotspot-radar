@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_beijing": "2026-12-29 07:28",
+  "generated_at_iso": "2026-12-28T23:28:57.310Z",
+  "mode": "ai",
+  "mode_note": "gemini / gemini-3.5-flash-lite",
+  "local_context": {
+    "solarTerm": {
+      "name": "小寒",
+      "month": 1,
+      "day": 5,
+      "tip": "全年最冷时段开启，适合聊温阳祛寒、督脉灸与冬季藏精",
+      "diffDays": 7,
+      "dateStr": "1月5日"
+    },
+    "weather": {
+      "city": "杭州大转塘",
+      "today": "-1~13°C",
+      "range5d": "-3~17°C",
+      "maxRainProb": "10%",
+      "alerts": [
+        "未来3天最高温将骤降 7°C（御仁堂换季保暖/防寒湿选题窗口）",
+        "未来5天最低温下探 -3°C（适合聊温阳督脉灸、护手脚保暖）"
+      ]
+    }
+  },
+  "headline": "柔刚并济破局：从中亚基建大通道到小寒时节东方生命力",
+  "hongrige_brief": [
+    "中吉乌铁路及吉国投资升温进入实质快车道，琴姐年后赴吉国考察正当其时，可提前切入基建与跨境供应链的信息差红利。",
+    "女性创业与AI融合度高但痛点不在技术在心力，琴姐“御仁堂主理人×建筑掌门人”的双重身份是天然对抗焦虑的锚点。",
+    "杭州气温骤降叠加小寒临近，御仁堂的温阳督脉灸与芳香调养迎来黄金转化期，可结合换季气象直接转化同城精准客流。"
+  ],
+  "qinjie_top_picks": [
+    {
+      "rank": 1,
+      "dimension": "硬核出海·中亚基建",
+      "title": "中吉乌铁路加速推进，中国与中亚联手打通欧亚新通道",
+      "source": "QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vb2pGcTFRbDFTN0tzOXhQd191UWFKZDBMRnZfeEE3Qlp5aHBRaUJkQXpOWEVVTno4cl9FWWNJQ01QWHFQQTZxbzNjTENQb1piQW1VV19R?oc=5",
+      "heat_stage": "国内外信息差",
+      "summary": "中吉乌铁路建设加速推进，正全面打通欧亚大陆新交通动脉，中亚基建与投资迎来历史性机遇。",
+      "why_qinjie": "高度契合琴姐即将带队前往吉尔吉斯斯坦考察道路施工与基建项目的核心布局，展现女性操盘硬核基建的非凡格局。",
+      "hooks": [
+        "很多人问我，一个做中医美学和实体医馆的江南女性，为什么总盯着地图上的吉尔吉斯斯坦？",
+        "当所有人的目光还停留在国内内卷时，欧亚大陆的基建大动脉正在悄悄改写全球贸易的规则。"
+      ],
+      "shoot_outline": [
+        "切入点：从近日备受关注的中吉乌铁路与欧亚通道打通聊起，打破大众对基建只是男人的事的刻板印象。",
+        "结合自身：分享自己为什么把目光投向中亚基建与道路施工，年后实地考察不只是商业布局，更是寻找跨文化生长的硬核机会。",
+        "升华金句：真正的远见，永远是左手守得住江南的慢生活，右手撑得起欧亚大地的硬基建。"
+      ],
+      "scene_tip": "建议在御仁堂的办公桌前或书房，背景放一幅中亚及欧亚铁路交通地图，手里拿一支笔，姿态沉稳、眼神坚定。",
+      "compliance_tip": "聚焦工程基建与商业合作机遇，不涉及地缘政治敏感站队，展现建设者与创业者的视野。"
+    },
+    {
+      "rank": 2,
+      "dimension": "东方健康美学",
+      "title": "怕冷又爱上火，问题不止在阳虚！中医解读冬至温养的气血密码",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRY21oY0ZnR0doVHRLdU1NSkZGdFd4UXBpRU1jUzRnSWkxcW5DR05Lb2hLbVdrNEN2S19MdlFXNE1TOXoxVHpGZUFoXzg0eHlaam8tNnYtQU9TOWF4eUtmcHVDSHYtTTliTTBwQ2daYUVqY2xGSVBmcjhVWWFaUVk?oc=5",
+      "heat_stage": "节气提前预埋",
+      "summary": "杭州气温骤降且小寒临近，中医针对冬日气血双虚、外寒内热推出温养调调理法则。",
+      "why_qinjie": "结合杭州大转塘御仁堂当前的气候背景（未来气温骤降7℃），顺应节气推出督脉灸与温阳调养，极为自然且专业。",
+      "hooks": [
+        "这几天走在杭州的大转塘，寒气逼人。很多客人来医馆第一句话就说：琴姐，我怎么一边手脚冰凉，一边还容易上火？",
+        "越是到这种气温骤降的日子，身体越是在提醒我们：该学会给生命做减法、给阳气做加法了。"
+      ],
+      "shoot_outline": [
+        "指出痛点：分析为什么现代人特别是女性在天冷时容易出现“怕冷又上火、虚不受补”的气血郁滞状态。",
+        "给出解法：分享御仁堂的日常调养逻辑，顺应小寒节气，通过督脉灸、葫芦灸与多特瑞精油芳香，把体内的阳气温和“藏”好。",
+        "温度软落点：养生从来不是跟风进补，而是顺时而为，照顾好自己的身体，就是女性最顶级的自律。"
+      ],
+      "scene_tip": "御仁堂馆内茶席，手边煮着温热的草本茶，镜头呈现东方美学古朴质感的空间，语气轻柔温暖。",
+      "compliance_tip": "严禁出现“包治百病”等绝对化承诺，聚焦体质调养、生活节律与日常养护。"
+    },
+    {
+      "rank": 3,
+      "dimension": "女性成长",
+      "title": "86%女性创业者用了AI，但真正拖垮她们的从来不是技术",
+      "source": "Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ld1JrTGdIQzk1eXVoVUdHd3MtQ2FFYUhNeHZrRlowOGQ0LU5PZ1dCNFJIVm4yMXpCcnZqYXV5Z3o1Z2JTdjdmdnNyRWlfeXlGODdPd3d3?oc=5",
+      "heat_stage": "正在发酵",
+      "summary": "调查显示绝大多数女性创业者积极拥抱新技术，但内耗、情绪内核与平衡压力才是创业最大的挑战。",
+      "why_qinjie": "完美呼应琴姐身兼多重身份（中医馆掌门人、建筑公司老板、即将出海）的超级个体成长内核，极具同频共鸣力。",
+      "hooks": [
+        "看到一条很有意思的数据：86%的女性创业者都在用AI，但我发现真正拖垮大家的，从来不是不会用技术。",
+        "作为同时管着中医馆和建筑公司、还要操心出海的人，我也常常被问：琴姐，你怎么做到永远不慌的？"
+      ],
+      "shoot_outline": [
+        "破除焦虑：技术只是工具，真正消耗女性创业者的，是无休止的内耗、对不确定性的恐惧，以及想把每件事都做到完美的执念。",
+        "经验分享：分享自己如何在多重身份中切换自如——建立清晰的边界感，把能量留给最核心的事，情绪稳了，商业局就顺了。",
+        "价值升华：女性最好的商业护城河，不是硬扛，而是拥有随时能够“清空重启”的生命力美学。"
+      ],
+      "scene_tip": "随性站在大转塘街区或者工作室窗前，衣着利落干练中透着东方温婉，松弛感拉满。",
+      "compliance_tip": "传递正向独立价值观，不制造性别对立，展现大格局商业女性的通透。"
+    },
+    {
+      "rank": 4,
+      "dimension": "全球商业视野",
+      "title": "FDI into Kyrgyzstan grows by 54.3%",
+      "source": "Kabar 国家通讯社",
+      "url": "https://en.kabar.kg/news/fdi-into-kyrgyzstan-grows-by-543/",
+      "cross_platform": 1,
+      "matched_keywords": [
+        "kyrgyzstan"
+      ],
+      "heat_stage": "国内外信息差",
+      "summary": "吉尔吉斯斯坦前三季度外国直接投资大幅增长54.3%，国家投资署正大力吸引区域投资与简化外商签证。",
+      "why_qinjie": "极为精准的海外一手商业信息差，为琴姐年后考察吉尔吉斯斯坦提供宏观数据背书，展现其具备国际视野的商业敏感度。",
+      "hooks": [
+        "最近翻看中亚的一手经济简报，发现一个被国内很多人忽略的数据：吉尔吉斯斯坦的外国直接投资在前三季度增长了超过54%。",
+        "当大家还在讨论哪里饱和时，一带一路沿线的新兴市场正在以惊人的速度打开大门。"
+      ],
+      "shoot_outline": [
+        "信息差分享：用客观克制的语调，拆解吉国投资增长背后的区域贸易与基建红利。",
+        "个人视角：这也是为什么我们团队在年后把考察第一站定在那里的原因——去看真正的增量市场，去实体经济的一线寻找答案。",
+        "结语寄语：商业的本质是去有结果的地方。有见识的行动，永远比盲目的观望更有力量。"
+      ],
+      "scene_tip": "办公桌前翻阅英文资料或平板电脑，展现专业、理性、具有国际视野的女性企业家风范。",
+      "compliance_tip": "基于公开经济数据进行商业视角解读，客观严谨。"
+    },
+    {
+      "rank": 5,
+      "dimension": "女性成长",
+      "title": "她没讲女性成长，却用一记重拳，敲醒女性对生命的敬畏",
+      "source": "QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XYzFCRXl5T0pfbDVfQW1sUDg5Z3hUd2tKZ3BlbE4wMURHeDBTaGZ6SlhnaEg2aXltX0lBb2RHWk5mR2pGZGtUTGphWGh6b2pYM3VSQ21B?oc=5",
+      "heat_stage": "正在发酵",
+      "summary": "关于生命力、敬畏心与女性自我觉醒的高品质讨论，打破流于表面的心灵鸡汤。",
+      "why_qinjie": "与琴姐御仁堂提倡的“中医生命力美学”不谋而合，适合做一次有深度、有灵魂共鸣的心灵对谈。",
+      "hooks": [
+        "现在市面上讲女性独立的鸡汤太多了，但我最近看到一句话，却像一记重拳，瞬间把我敲醒。",
+        "我们总是在向外要结果、要认可，却常常忘了对自己的生命本身，存有一份真正的敬畏。"
+      ],
+      "shoot_outline": [
+        "切入点：探讨当代女性对生命状态的焦虑，反思“用力过猛”的生活方式。",
+        "中医与生命观：结合中医里对“精气神”的理解，生命力不是跟岁月对抗，而是顺应自然、懂得在适时的时候收敛与蓄力。",
+        "金句收尾：最好的活法，是眼里有星辰大海，心中有对生命的敬畏，不急不躁，自然长成自己的参天大树。"
+      ],
+      "scene_tip": "御仁堂中式长廊或靠窗茶台，光影斑驳，营造静心、内省、高级的治愈感。",
+      "compliance_tip": "表达克制温暖，传递积极向上的人文关怀与生命哲学。"
+    }
+  ],
+  "sections": {
+    "central_asia_infra": [
+      {
+        "title": "中吉乌铁路加速推进，中国与中亚联手打通欧亚新通道",
+        "original_title": "China and Central Asia Back Middle Corridor and New Railway Through Kyrgyzstan",
+        "summary": "中吉乌铁路及中亚跨里海国际运输走廊建设全面提速，打通欧亚交通新动脉。",
+        "source": "The Times Of Central Asia / 见道网",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHhQVXJFY0dlMHdSVnMzSXViYWtBQ2xLN2lmOGhmSlZXUXkzVmVDdjI1c1pRMERDYXJTZEJOVm1yNGJmRHVrYlQxaG04aUsxcHV2LUJ0V0hMSV9BbV9oYm1nTzRhWHotWHN3cGh4b3oyZW5kVGZJR19zNnFSQ1BwLW9NdkdRTW5TclNXWGl3c21wdzIzR0FXWHFBZ2xtcFVE?oc=5",
+        "tag": "中吉乌铁路 / 营商动态 / 信息差"
+      },
+      {
+        "title": "吉尔吉斯斯坦靠转口俄货四年GDP翻倍，抓紧砸钱修中吉乌铁路",
+        "original_title": "Kyrgyzstan infrastructure and trade growth",
+        "summary": "吉尔吉斯斯坦通过转口贸易实现GDP高速增长，并将资金大力投入到中吉乌铁路及公路基建中。",
+        "source": "QQ News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rS3B2cGNERlNhUVJTSnVKZzItRkRxTURqRFVvLVJZWkFvV2w3dFIwTVJmdUJYcnZLTm05RWtYU21ZTWRlOFA0NHU3cjNSQ2h4NFZsb1F3?oc=5",
+        "tag": "道路招标 / 营商动态"
+      },
+      {
+        "title": "吉尔吉斯斯坦投资流入增长54.3%，国家投资署发力吸引外资",
+        "original_title": "FDI into Kyrgyzstan grows by 54.3%",
+        "summary": "前三季度吉尔吉斯斯坦FDI大增，并推出支持外国投资者的签证与园区优惠政策。",
+        "source": "Kabar 国家通讯社",
+        "url": "https://en.kabar.kg/news/fdi-into-kyrgyzstan-fdi-grows-by-543/",
+        "tag": "营商动态 / 信息差"
+      },
+      {
+        "title": "比什凯克自由经济区上半年吸引24.5亿索姆投资",
+        "original_title": "Bishkek FEZ attracts 2.45B soms in investments over 6 months",
+        "summary": "比什凯克自贸区投资热度持续攀升，成为中亚区域产业合作的重要枢纽。",
+        "source": "Kabar 国家通讯社",
+        "url": "https://en.kabar.kg/news/bishkek-fez-attracts-245b-soms-in-investments-over-6-months/",
+        "tag": "营商动态"
+      }
+    ],
+    "women_growth": [
+      {
+        "title": "86%女性创业者用了AI，但真正拖垮她们的从来不是技术",
+        "original_title": "86%女性创业者用了AI...",
+        "summary": "报告指出技术普及背后，女性创业者的情绪内核、内耗与平衡压力更值得被关注。",
+        "source": "Jiemian.com",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ld1JrTGdIQzk1eXVoVUdHd3MtQ2FFYUhNeHZrRlowOGQ0LU5PZ1dCNFJIVm4yMXpCcnZqYXV5Z3o1Z2JTdjdmdnNyRWlfeXlGODdPd3d3?oc=5",
+        "tag": "女性创业 / 情绪内核"
+      },
+      {
+        "title": "临港“她”创联盟年度收官：开放麦接住女性创业者的焦虑与底气",
+        "original_title": "临港“她”创联盟年度收官",
+        "summary": "通过开放麦等形式，女性创业者直面经营与心智焦虑，构建互助共赢的创业生态。",
+        "source": "凤凰网",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WSkRQNDVhZ0VjUTNwVi1GM2w5alVDY2lFdlJpczMwUE96cThJVjhrSlpBaUdYUU40Y3BmVDVfVC1ERTVMeUtCWmhFRFY?oc=5",
+        "tag": "女性成长 / 商业韧性"
+      },
+      {
+        "title": "她没讲女性成长，却用一记重拳，敲醒女性对生命的敬畏",
+        "original_title": "她没讲女性成长...",
+        "summary": "引发全网关于生命力、自然法则与当代女性独立内核的高质量思辨。",
+        "source": "QQ News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XYzFCRXl5T0pfbDVfQW1sUDg5Z3hUd2tKZ3BlbE4wMURHeDBTaGZ6SlhnaEg2aXltX0lBb2RHWk5mR2pGZGtUTGphWGh6b2pYM3VSQ21B?oc=5",
+        "tag": "女性成长 / 生命力美学"
+      }
+    ],
+    "health_aesthetics": [
+      {
+        "title": "怕冷又爱上火，问题不止在阳虚！中医解读冬至温养的气血密码",
+        "original_title": "怕冷又爱上火...",
+        "summary": "新华网专访中医专家，解析换季时节外寒内热与气血郁滞的辨证调养之道。",
+        "source": "新华网",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRY21oY0ZnR0doVHRLdU1NSkZGdFd4UXBpRU1jUzRnSWkxcW5DR05Lb2hLbVdrNEN2S19MdlFXNE1TOXoxVHpGZUFoXzg0eHlaam8tNnYtQU9TOWF4eUtmcHVDSHYtTTliTTBwQ2daYUVqY2xGSVBmcjhVWWFaUVk?oc=5",
+        "tag": "中医养生 / 气血调理"
+      },
+      {
+        "title": "女性朋友看过来，天冷别急着进补！冬季养生核心在于“藏”",
+        "original_title": "女性朋友看过来...",
+        "summary": "上观新闻科普冬季女性温阳进补的常见误区与“固本培元”的日常养护原则。",
+        "source": "上观新闻",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iSEk3RzhDRTVsdzVKU0RhbGtnX21LbUdreTVySlViLW1MejF2Tzc3RFkxTXo5cF9xMmRHck1lNDAyeTYwWmRTOWZkaXFxdFZ4ZWdfcDBwdGo?oc=5",
+        "tag": "女性养生 / 节气调养"
+      },
+      {
+        "title": "翻来覆去睡不着？试试中医这套“内外兼修”助眠法",
+        "original_title": "翻来覆去睡不着...",
+        "summary": "针对年末职场与创业人群高发的睡眠障碍，中医给出从内调到外护的综合解法。",
+        "source": "凤凰网",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuR3VtaVdZQW44M19fNTY0NTNDT212Rl9OcjYyQWI5MHJ5ZTczbUY5ODdOQm1QdXNtNGRpRkcwSVdhMHBrZ09tZnhFc3o?oc=5",
+        "tag": "睡眠健康 / 中医内调"
+      }
+    ],
+    "cn_hot": [
+      {
+        "title": "古巴宣布与美国断交 / 美国对古巴采取动作引发地缘关注",
+        "original_title": "古巴宣布与美国断交",
+        "summary": "美古关系急剧变化，相关地缘政治动态登上各大平台热榜前列。",
+        "source": "抖音热点 / 百度热搜",
+        "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+        "tag": "国际大势"
+      },
+      {
+        "title": "用万能旅行拍照姿势美美出片 / 耗时三年拍下古诗词里的中国",
+        "original_title": "用万能旅行拍照姿势美美出片",
+        "summary": "小红书高热生活方式与美学出片话题，展现当代大众对诗意栖居与视觉审美的追求。",
+        "source": "小红书热榜",
+        "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%B9%E7%89%87",
+        "tag": "生活美学 / 出片指南"
+      }
+    ],
+    "global_biz_ai": [
+      {
+        "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
+        "original_title": "OpenAI revenue growth slows",
+        "summary": "大模型商业化面临增速放缓与高昂烧钱成本的双重考验，AI行业进入深水区。",
+        "source": "财联社热门 / 华尔街见闻",
+        "url": "https://www.cls.cn/detail/2574638",
+        "tag": "AI商业化 / 资本风向"
+      },
+      {
+        "title": "特朗普称不会签署对AI芯片出口施加严厉限制的法案",
+        "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "美国政坛与科技产业在AI芯片出口管制问题上博弈加剧，跨国供应链走向备受关注。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+        "tag": "AI芯片 / 全球供应链"
+      },
+      {
+        "title": "新加坡成为首个在英伟达芯片丑闻中对Megaspeed提出指控的国家",
+        "original_title": "Singapore charges Megaspeed in Nvidia chip scandal",
+        "summary": "涉及芯片走私与跨国供应链合规审查的案件在新加坡取得实质进展。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        "tag": "全球供应链 / 科技合规"
+      }
+    ]
+  },
+  "source_statuses": [
+    {
+      "id": "hsc_xiaohongshu",
+      "label": "小红书热榜",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "hsc_douyin",
+      "label": "抖音热点",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "hsc_weibo",
+      "label": "微博热搜",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "nn_zhihu",
+      "label": "知乎热榜",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "nn_toutiao",
+      "label": "今日头条",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "nn_bilibili-hot-search",
+      "label": "B站热搜",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "nn_baidu",
+      "label": "百度热搜",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "nn_cls-hot",
+      "label": "财联社热门",
+      "ok": true,
+      "count": 13,
+      "note": "实时成功"
+    },
+    {
+      "id": "nn_wallstreetcn-hot",
+      "label": "华尔街见闻",
+      "ok": true,
+      "count": 10,
+      "note": "实时成功"
+    },
+    {
+      "id": "kg_24kg",
+      "label": "24.kg（吉尔吉斯斯坦头条）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "kg_kabar_en",
+      "label": "Kabar 国家通讯社（英文）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "gnews_kg_infra_en",
+      "label": "中亚道路基建与中吉合作（英文聚合）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "gnews_kg_infra_zh",
+      "label": "吉尔吉斯斯坦公路/基建/中吉乌（中文聚合）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "gnews_women_growth_zh",
+      "label": "女性成长与创业动态（中文聚合）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "gnews_tcm_health_zh",
+      "label": "中医养生/抗衰/睡眠健康（中文聚合）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "bbc_health",
+      "label": "BBC Health（海外健康趋势）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "bbc_world",
+      "label": "BBC World（全球大事）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    },
+    {
+      "id": "google_trends_us",
+      "label": "Google Trends 美国实时热搜",
+      "ok": true,
+      "count": 10,
+      "note": "实时成功"
+    },
+    {
+      "id": "hacker_news",
+      "label": "Hacker News（AI与科技前沿）",
+      "ok": true,
+      "count": 15,
+      "note": "实时成功"
+    }
+  ]
+}
