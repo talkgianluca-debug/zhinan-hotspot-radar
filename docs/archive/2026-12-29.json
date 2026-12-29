@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_beijing": "2026-12-29 14:42",
-  "generated_at_iso": "2026-12-29T06:42:01.201Z",
+  "generated_at_beijing": "2026-12-29 20:55",
+  "generated_at_iso": "2026-12-29T12:55:00.469Z",
   "mode": "ai",
-  "mode_note": "gemini / gemini-3.5-flash-lite",
+  "mode_note": "gemini / gemini-3-flash-preview",
   "local_context": {
     "solarTerm": {
       "name": "小寒",
@@ -16,300 +16,224 @@
     "weather": {
       "city": "杭州大转塘",
       "today": "-1~12°C",
-      "range5d": "-3~16°C",
-      "maxRainProb": "16%",
+      "range5d": "-3~17°C",
+      "maxRainProb": "4%",
       "alerts": [
-        "未来3天最高温将骤降 7°C（御仁堂换季保暖/防寒湿选题窗口）",
+        "未来3天最高温将骤降 8°C（御仁堂换季保暖/防寒湿选题窗口）",
         "未来5天最低温下探 -3°C（适合聊温阳督脉灸、护手脚保暖）"
       ]
     }
   },
-  "headline": "柔刚并济蓄力中亚：从御仁堂冬日温养到吉尔吉斯斯坦基建出海",
+  "headline": "中吉乌铁路改写中亚命运，女性创业者正加速拥抱AI",
   "hongrige_brief": [
-    "中吉乌铁路及吉国基建进入密集利好期，琴姐作为即将出海的建筑公司创始人，可切入“内陆国基建破局与女性全球视野”做深度内容，抢占出海认知高地。",
-    "杭州未来3天最高温骤降7℃且临近小寒节气，御仁堂的督脉灸、温阳祛寒是天然流量抓手，结合“年末充电”概念极易引发高净值女性共鸣。",
-    "AI时代86%女性创业者虽已入局但普遍面临心理承压，可联动科技趋势输出“技术不是终点，内驱力与情绪内核才是女性创业护城河”的观点。"
+    "吉尔吉斯斯坦靠转口贸易四年GDP翻倍，这是基建出海的重大利好信号，建议琴姐在考察中重点关注当地物流节点商机。",
+    "公安部预警银企直联遭AI攻击，提醒琴姐建筑公司财务系统加强防范，同时关注AI在女性创业中的效率工具属性而非替代属性。",
+    "中吉乌铁路预计2033年完工，这是一个长达十年的国运周期，琴姐的出海人设应定位为‘长期主义的建设者’而非短期投机客。"
   ],
   "qinjie_top_picks": [
     {
       "rank": 1,
       "dimension": "硬核出海·中亚基建",
-      "title": "中吉乌铁路已完成两成，2031年列车将穿天山开行",
-      "source": "见道网 / 英文聚合",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BdWFCSGdzT0RJRkp3T3VKRGxFTk15RzhHR1hOYVJqQmU3dnRoX1NURmt5SG11SnA4bUREMU1XSG5YWVdyLUFJWk0yYy1uaG05Unlxag?oc=5",
-      "heat_stage": "正在发酵 / 国内外信息差",
-      "summary": "中吉乌铁路建设持续推进，吉尔吉斯斯坦正通过转口贸易与基建合作全面融入欧亚互联大通道。",
-      "why_qinjie": "完美契合琴姐即将赴吉尔吉斯斯坦考察道路施工与基建项目的宏观背景，用女企业家的实地远见打破大众对建筑行业的刻板印象。",
+      "title": "吉尔吉斯斯坦GDP翻倍背后的‘路’：中吉乌铁路的十年之约",
+      "source": "QQ News / Kabar",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rS3B2cGNERlNhUVJTSnVKZzItRkRxTURqRFVvLVJZWkFvV2w3dFIwTVJmdUJYcnZLTm05RWtYU21ZTWRlOFA0NHU3cjNSQ2h4NFZsb1F3?oc=5",
+      "heat_stage": "国内外信息差",
+      "summary": "吉尔吉斯斯坦靠转口贸易实现GDP翻倍，中吉乌铁路已完成20%，预计2033年全线贯通。",
+      "why_qinjie": "将‘修路’的硬核业务与‘国运’结合，体现琴姐作为女性企业家的宏大格局与出海前瞻性。",
       "hooks": [
-        "很多人问我，一个做中医美学的人，为什么总盯着几千里外吉尔吉斯斯坦的修路和基建？",
-        "当大洋彼岸的重卡正驶过天山脚下，真正的商业局中人，已经看到了欧亚大陆腹地正在裂变的巨大机遇。"
+        "很多人问我，为什么要在年后去吉尔吉斯斯坦修路？因为在那里，我看到了十年前的机遇。",
+        "当一个国家的GDP在四年内翻倍，它最缺的不是商品，而是连接世界的路。"
       ],
       "shoot_outline": [
-        "从宏观切入：中吉乌铁路和中亚基建的加速，正在重新定义欧亚腹地的物流与商业版图。",
-        "结合个人经历：分享自己即将带队去吉尔吉斯斯坦考察道路施工的初心——时代的基建红利，永远留给敢于走出去的人。",
-        "升华金句：无论是御仁堂里调理经络的“慢”，还是海外修路架桥的“快”，底层逻辑都是在建构经得起时间考验的生命力。"
+        "从吉尔吉斯斯坦GDP翻倍的数据切入，打破大家对中亚贫瘠的认知偏见。",
+        "分享自己作为建筑公司负责人，为什么选择在此时布局中亚基建（提到中吉乌铁路的战略意义）。",
+        "柔性表达：修路不仅是工程，更是连接，是女性力量在‘一带一路’上的硬核绽放。"
       ],
-      "scene_tip": "御仁堂办公桌前，桌上摊开一张欧亚地图或中亚基建项目图纸，身着干练西装或新中式，眼神坚定从容。",
-      "compliance_tip": "聚焦工程基建、商业逻辑与人文见闻，严禁对地缘政治做情绪化或敏感评判。"
+      "scene_tip": "琴姐坐在办公桌前，面前铺着中亚地图或工程图纸，手持铅笔勾勒，眼神坚定。",
+      "compliance_tip": "聚焦商业逻辑与建设愿景，不评论当地地缘政治敏感话题。"
     },
     {
       "rank": 2,
-      "dimension": "东方健康美学",
-      "title": "怕冷又爱上火，问题不止在阳虚！中医解读冬至温养的气血密码",
-      "source": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRY21oY0ZnR0doVHRLdU1NSkZGdFd4UXBpRU1jUzRnSWkxcW5DR05Lb2hLbVdrNEN2S19MdlFXNE1TOXoxVHpGZUFoXzg0eHlaam8tNnYtQU9TOWF4eUtmcHVDSHYtTTliTTBwQ2daYUVqY2xGSVBmcjhVWWFaUVk?oc=5",
-      "heat_stage": "节气提前预埋 / 气温骤降窗口",
-      "summary": "杭州即将迎来最高温骤降7℃和小寒节气，中医解析冬日“上火夹杂怕冷”的本质是气血郁滞与阳气不藏。",
-      "why_qinjie": "结合杭州大转塘气温骤降的本地痛点，直接切入御仁堂拿手项目（督脉灸、葫芦灸），给出专业且温和的冬日保养避坑指南。",
+      "dimension": "女性成长",
+      "title": "86%女性创业者已用上AI：拖垮我们的从来不是技术，而是内核",
+      "source": "界面新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ld1JrTGdIQzk1eXVoVUdHd3MtQ2FFYUhNeHZrRlowOGQ0LU5PZ1dCNFJIVm4yMXpCcnZqYXV5Z3o1Z2JTdjdmdnNyRWlfeXlGODdPd3d3?oc=5",
+      "heat_stage": "正在发酵",
+      "summary": "调研显示绝大多数女性创业者已拥抱AI，但真正的挑战在于如何在技术浪潮中保持战略定力。",
+      "why_qinjie": "琴姐作为御仁堂与建筑公司双线操盘手，谈AI工具与女性直觉、韧性的平衡极具说服力。",
       "hooks": [
-        "杭州这两天断崖式降温，很多老客人来御仁堂就跟我说：琴姐，我明明手脚冰凉，可一吃温补的东西就上火，到底怎么回事？",
-        "越到数九寒天，身体反而越容易虚不受补？今天带大家看懂冬天藏精的真正密码。"
+        "AI能帮我写一百份标书，但它写不出我走进工地现场时的那份直觉。",
+        "别怕被AI替代，在这个算法时代，女性的感性与内核稳健，才是最稀缺的算力。"
       ],
       "shoot_outline": [
-        "指出误区：一怕冷就盲目大鱼大肉进补，结果虚火上炎，这其实是气机郁滞、阳不入阴的表现。",
-        "给出方案：结合小寒节气与降温天气，分享御仁堂推崇的温阳祛寒法，如督脉灸、精油芳香调理的日常居家避坑点。",
-        "温柔收尾：养生不是跟身体较劲，顺应天时，把气血养匀了，体自然就暖了。"
+        "引用86%的数据，肯定女性在技术应用上的敏锐度。",
+        "反转观点：技术只是杠杆，创业者的‘心力’和‘定力’才是支点（结合自己管理医馆与建筑公司的双重压力）。",
+        "金句升华：工具向外求效率，内核向内求生长。"
       ],
-      "scene_tip": "御仁堂馆内茶席，手握一杯温热的草本茶，背景是古朴雅致的中医馆长廊，松弛感与专业感兼具。",
-      "compliance_tip": "严禁使用绝对化疗效承诺（如根治、包好），重点输出体质调养观念与生活方式优化。"
+      "scene_tip": "在御仁堂茶席前，一边优雅泡茶，一边谈论硬核科技，形成强烈的视觉反差。",
+      "compliance_tip": "避免过度神化AI，强调人的主体价值。"
     },
     {
       "rank": 3,
-      "dimension": "女性成长",
-      "title": "86%女性创业者用了AI，但真正拖垮她们的从来不是技术",
-      "source": "界面新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ld1JrTGdIQzk1eXVoVUdHd3MtQ2FFYUhNeHZrRlowOGQ0LU5PZ1dCNFJIVm4yMXpCcnZqYXV5Z3o1Z2JTdjdmdnNyRWlfeXlGODdPd3d3?oc=5",
-      "heat_stage": "刚起势 / 国内外信息差",
-      "summary": "调研显示绝大多数女性创业者已拥抱AI技术，但内耗、情绪压力与对不确定性的焦虑才是创业路上最大的隐形瓶颈。",
-      "why_qinjie": "双重身份（传统医馆掌门人 + 建筑公司/出海创业者）让琴姐对女性创业者的精神内耗与破局之道有极强的高频共鸣。",
+      "dimension": "东方健康美学",
+      "title": "小寒将至：全年最冷时段，如何为‘能量不足’的身体充电？",
+      "source": "新华网 / 杭州天气预警",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRY21oY0ZnR0doVHRLdU1NSkZGdFd4UXBpRU1jUzRnSWkxcW5DR05Lb2hLbVdrNEN2S19MdlFXNE1TOXoxVHpGZUFoXzg0eHlaam8tNnYtQU9TOWF4eUtmcHVDSHYtTTliTTBwQ2daYUVqY2xGSVBmcjhVWWFaUVk?oc=5",
+      "heat_stage": "节气提前预埋",
+      "summary": "杭州气温骤降，小寒节气临近，中医建议针对‘气血亏虚’与‘湿阻气郁’进行辨证温养。",
+      "why_qinjie": "结合杭州大转塘实地天气与御仁堂核心项目（督脉灸），提供实用的冬季避坑指南。",
       "hooks": [
-        "看到一条数据说86%的女性创业者都在用AI，但我身边很多女老板最焦虑的，从来不是技术跟不上。",
-        "真正拖垮优秀女性的，往往不是不会用工具，而是那根时刻紧绷、不敢松一下的心弦。"
+        "杭州的冷是钻心的，很多姐妹最近觉得‘能量不足’，其实是身体在提醒你该‘藏’了。",
+        "别在最冷的时候盲目进补，分清你是‘阳虚’还是‘气郁’，这很重要。"
       ],
       "shoot_outline": [
-        "剖析现象：工具再先进，也只能解决效率，解决不了焦虑。女性创业者常常背负着家庭与事业的双重期待。",
-        "分享心得：作为同时经营中医馆和建筑出海的人，我的经验是：稳住内核比盲目奔跑更重要。学会借力，更要学会放过自己。",
-        "升华共鸣：独立不是无所不能，而是允许自己有节奏地去赢，也能从容地去面对不确定性。"
+        "结合未来3天降温8度的天气预警，提醒保暖防寒湿。",
+        "科普‘小寒’温阳的重要性，简单介绍督脉灸或葫芦灸如何帮助身体‘充电’。",
+        "温和提醒：养生不是跟风，是顺应自然的节奏，爱自己从觉察体温开始。"
       ],
-      "scene_tip": "在窗明几净的办公室，随性靠在椅背上，语调温和坚定，展现不焦虑的成熟女性力量。",
-      "compliance_tip": "聚焦女性心智成长与商业韧性，传递正向积极的职场与创业观。"
+      "scene_tip": "在御仁堂长廊或诊室内，背景有淡淡的艾烟缭绕，琴姐披着羊绒披肩，语速缓慢从容。",
+      "compliance_tip": "严禁承诺‘根治’，强调‘调理观念’与‘日常养护’。"
     },
     {
       "rank": 4,
       "dimension": "全球商业视野",
-      "title": "Kyrgyzstan expands cooperation with six countries in construction sector",
-      "source": "Kabar 国家通讯社",
-      "url": "https://en.kabar.kg/news/kyrgyzstan-expands-cooperation-with-six-countries-in-construction-sector/",
-      "heat_stage": "海外一手信息差",
-      "summary": "吉尔吉斯斯坦在建筑和基建领域加速开放，2026年已与多个国家和外资代表密集开展数十场合作对接，投资热度持续攀升。",
-      "why_qinjie": "一手英文本地资讯的中文首发解读，直接印证了琴姐年后赴吉尔吉斯斯坦考察道路施工与基建项目的商业直觉与前瞻性。",
+      "title": "从海岛到全球：‘她力量’正在重塑全球供应链与公益版图",
+      "source": "海南在线 / 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SZXo2YmFQMG5RcmYxRTlIdGxST3JIVW9LUmZfRTJFeXVrVHRyQnRKTi1DYndEdzlKN3VqdDRGajE0ZmNvMk5XS1hEbFRXc2xLdW90a011NnBtaTlLaGpBeThwbHFXUS1qT1FadE13YTNhLTN4?oc=5",
+      "heat_stage": "刚起势",
+      "summary": "多地举行女性创业赋能活动，强调女性在‘她经济’与全球商业合作中的独特韧性。",
+      "why_qinjie": "将国内的‘她力量’趋势与自己即将出海吉尔吉斯斯坦的行动关联，提升人设高度。",
       "hooks": [
-        "今天看到吉尔吉斯斯坦国家通讯社的一组最新数据，更加坚定了我们年后要实地去看一看的决心。",
-        "当所有人的目光还停留在传统国内市场时，欧亚腹地的基建与建筑大门，正在向中国企业敞开。"
+        "女性的商业力量，不应该只在写字楼里，也可以在海岛，在丝绸之路的工地上。",
+        "为什么越来越多的女性开始主导全球贸易？因为我们更擅长在复杂关系中寻找共赢。"
       ],
       "shoot_outline": [
-        "信息差解读：吉国官方正在大幅扩大建筑和基建领域的国际合作，这对于具备工程基因的中国民营企业来说是历史性窗口期。",
-        "个人视角：很多人觉得建筑修路是男人的战场，但我恰恰认为，女性细腻的风险把控和跨文化沟通，在出海项目中往往是不言而喻的优势。",
-        "商业展望：真正的全球视野，不是坐在家里看新闻，而是用脚步去丈量真实的商业荒野。"
+        "分享近期看到的女性创业者联盟动态，感慨女性商业觉醒。",
+        "结合自己即将开启的吉尔吉斯斯坦考察，谈谈女性在跨文化沟通中的优势。",
+        "呼吁：女性的视野可以更广阔，去看看世界，去定义自己的商业版图。"
       ],
-      "scene_tip": "站在御仁堂落地窗前或差旅途中，展现向远方眺望的格局感和蓄势待发的干练气质。",
-      "compliance_tip": "聚焦商业投资与基建出海机遇，保持客观专业的中性表达。"
+      "scene_tip": "随手拍风格，在杭州大转塘街区或咖啡馆，展现一种‘随时准备出发’的松弛感。",
+      "compliance_tip": "聚焦女性成长与商业洞察，避免涉及敏感国际政治评价。"
     },
     {
       "rank": 5,
-      "dimension": "女性成长",
-      "title": "临港“她”创联盟年度收官：一场开放麦，接住女性创业者的焦虑与底气",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WSkRQNDVhZ0VjUTNwVi1GM2w5alVDY2lFdlJpczMwUE96cThJVjhrSlpBaUdYUU40Y3BmVDVfVC1ERTVMeUtCWmhFRFY?oc=5",
+      "dimension": "东方健康美学",
+      "title": "古诗词里的中国：为什么我们依然需要那份‘气血感’的审美？",
+      "source": "小红书热榜 / 新浪网",
+      "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
       "heat_stage": "正在发酵",
-      "summary": "女性创业者通过开放麦等形式卸下伪装、直面焦虑，在抱团成长中重塑创业底气。",
-      "why_qinjie": "用松弛、真诚的口吻探讨女性创业圈层的抱团与能量流动，契合琴姐在高端女性社群（御仁堂与商业圈）的引领者形象。",
+      "summary": "摄影师耗时三年拍下古诗词里的中国，引发全网对中式审美与‘气血感’影像的讨论。",
+      "why_qinjie": "将‘东方美学’从视觉延伸到生命力，关联御仁堂的‘生命力美学’内核。",
       "hooks": [
-        "最近看到很多城市都在做女性创业者的开放麦，大家坐在一起，说的最多的反而不是成功，而是那些撑不下去的瞬间。",
-        "为什么优秀的女性聚在一起，总能瞬间卸下盔甲？因为真正的底气，从来不是装出来的无所不能。"
+        "真正的中式美学，不是靠滤镜磨出来的，而是身体里透出来的那份‘气血感’。",
+        "看了那些古诗词里的风景，我才明白，养生养的其实是那份与天地共鸣的精气神。"
       ],
       "shoot_outline": [
-        "共情切入：女老板、女掌门人外表看似光鲜，背后都有外人难懂的孤独与重担。",
-        "社群价值：我们需要一个地方，可以不用紧绷，可以真实地交流脆弱与困惑，然后再充满电出发。",
-        "温暖收尾：不管是御仁堂的茶席，还是出海路上的同行者，好的同行者就是彼此最硬的底气。"
+        "从热点摄影作品切入，赞美中式山水的意境。",
+        "转折到人的状态：最好的化妆品是饱满的气血，是内心的安宁。",
+        "落点：在御仁堂，我们不仅调理身体，更是在守护这份传承千年的东方生命美学。"
       ],
-      "scene_tip": "御仁堂茶席边，泡茶倒水的流畅动作配合松弛随性的近景特写，营造深夜疗愈访谈感。",
-      "compliance_tip": "传递真诚、不贩卖焦虑、注重女性互助的正向价值观。"
+      "scene_tip": "在御仁堂茶席前，翻阅一本精美的画册或诗集，动作优雅，光影柔和。",
+      "compliance_tip": "保持审美调性，不进行低俗营销。"
     }
   ],
   "sections": {
     "central_asia_infra": [
       {
-        "title": "中吉乌铁路已完成两成，2031年列车将穿天山开行",
-        "original_title": "",
-        "summary": "中吉乌铁路建设稳步推进，作为泛亚铁路的重要西线，正重塑欧亚大陆物流与经贸格局。",
-        "source": "见道网",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BdWFCSGdzT0RJRkp3T3VKRGxFTk15RzhHR1hOYVJqQmU3dnRoX1NURmt5SG11SnA4bUREMU1XSG5YWVdyLUFJWk0yYy1uaG05Unlxag?oc=5",
-        "tag": "中吉乌铁路 / 基建落地"
+        "title": "超越基建：中吉乌铁路如何重塑欧亚地缘格局",
+        "original_title": "Beyond Infrastructure: How the China–Kyrgyzstan–Uzbekistan Railway Could Reshape Eurasian Geopolitics",
+        "summary": "深入分析中吉乌铁路对内陆国家吉尔吉斯斯坦的战略意义，不仅是交通线更是经济命脉。",
+        "source": "The Geopolitics",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXdQa3M3NEt1ZzFXZllmSU52cmlqQk1oQmtBTWpleUxMRDd1eXg5QVUyY1VWV0RKb2pnaTY4MUdKNGozejUzYTdoTFlINV9BMXpBeEU5cU04bGhtYjJjNnVJMkk0RW1BTGJmaEhfQWdBWFlOSnoydGlaUG42RVRTS21rLVNGVWxyTTRhREt6aGxybWxaajN1aDdvblBqTktKRzBLUlFzWVBKcWRwejhsZTFmRm5yckt2SXlmLWdyVTRWVTRkcllZ?oc=5",
+        "tag": "中吉乌铁路 / 地缘商业"
       },
       {
-        "title": "吉尔吉斯斯坦靠转口俄货四年GDP翻倍，抓紧砸钱修中吉乌铁路",
-        "original_title": "",
-        "summary": "转口贸易红利与基建升级形成正向循环，吉尔吉斯斯坦正迎来历史上罕见的经济活跃期。",
-        "source": "QQ News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rS3B2cGNERlNhUVJTSnVKZzItRkRxTURqRFVvLVJZWkFvV2w3dFIwTVJmdUJYcnZLTm05RWtYU21ZTWRlOFA0NHU3cjNSQ2h4NFZsb1F3?oc=5",
-        "tag": "营商动态 / 信息差"
-      },
-      {
-        "title": "Kyrgyzstan expands cooperation with six countries in construction sector",
-        "summary": "吉尔吉斯斯坦在建筑与基建领域持续扩宽国际合作，2026年密集开展多场外资与 delegations 对接。",
-        "source": "Kabar 国家通讯社",
-        "url": "https://en.kabar.kg/news/kyrgyzstan-expands-cooperation-with-six-countries-in-construction-sector/",
-        "tag": "道路招标 / 营商动态"
-      },
-      {
-        "title": "吉尔吉斯斯坦用中转贸易收入修中吉乌铁路，内陆国要换通道",
-        "original_title": "",
-        "summary": "内陆国依托全新贸易通道实现战略破局，为中国基建企业出海开辟广阔试验田。",
-        "source": "QQ News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YbmFDYmZ2YkJFVi1PNmRYN0RLVUVjelZFVW9jZ05NVzFlTnFXYUl4UFJUZmRNTEtIckVKLU5FUmlLWk4zaHN4M1VrdVJ0U3BTai12Wkh3?oc=5",
-        "tag": "中吉乌铁路 / 道路招标"
-      },
-      {
-        "title": "Kyrgyzstan Approves Chinese Loan for CKU Railway",
-        "summary": "吉尔吉斯斯坦正式批准中吉乌铁路中国贷款协议，项目实质性落地步伐加快。",
+        "title": "吉尔吉斯斯坦批准中吉乌铁路中国贷款协议",
+        "original_title": "Kyrgyzstan Approves Chinese Loan for CKU Railway",
+        "summary": "吉方正式批准相关融资协议，标志着这一跨国基建项目进入实质性加速阶段。",
         "source": "The Times Of Central Asia",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qQ3FmR1Bkc1pNNkFiaUVpZFdxOGhqcVoxN1pZQTdtbzlpd1djd3g3X3huSUo0NmtSQUhIMGJsLXhyLWZTSnNSeHozVW80SklDWlNoblVmcWdqT0U0NF8wSkNHMTBmRF85ZGhic09fWTlZRmUwVjlGaQ?oc=5",
-        "tag": "中吉乌铁路"
+        "tag": "项目进度 / 融资动态"
+      },
+      {
+        "title": "吉尔吉斯斯坦2026年建筑业合作扩展至六国",
+        "original_title": "Kyrgyzstan expands cooperation with six countries in construction sector",
+        "summary": "吉方积极吸引国际投资进入建筑领域，2026年已举行34场外国代表团对接会。",
+        "source": "Kabar 国家通讯社",
+        "url": "https://en.kabar.kg/news/kyrgyzstan-expands-cooperation-with-six-countries-in-construction-sector/",
+        "tag": "营商动态 / 基建机会"
       }
     ],
     "women_growth": [
       {
-        "title": "86%女性创业者用了AI，但真正拖垮她们的从来不是技术",
+        "title": "86%女性创业者已使用AI，内核稳健成为破局关键",
         "original_title": "",
-        "summary": "技术普及背后，女性创业者的心理承压与情绪内耗成为更值得关注的行业隐痛。",
+        "summary": "探讨女性在AI时代如何利用技术杠杆，同时克服非技术层面的创业障碍。",
         "source": "界面新闻",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ld1JrTGdIQzk1eXVoVUdHd3MtQ2FFYUhNeHZrRlowOGQ0LU5PZ1dCNFJIVm4yMXpCcnZqYXV5Z3o1Z2JTdjdmdnNyRWlfeXlGODdPd3d3?oc=5",
         "tag": "女性创业 / AI应用"
       },
       {
-        "title": "临港“她”创联盟年度收官：一场开放麦，接住女性创业者的焦虑与底气",
+        "title": "上海临港‘她’创联盟：开放麦接住女性创业者的焦虑",
         "original_title": "",
-        "summary": "通过开放麦等轻量化形式，女性创业者抱团卸下伪装，凝聚前行底气。",
+        "summary": "通过社区化运营赋能女性创业者，提升区域生活质感与商业活力。",
         "source": "凤凰网",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WSkRQNDVhZ0VjUTNwVi1GM2w5alVDY2lFdlJpczMwUE96cThJVjhrSlpBaUdYUU40Y3BmVDVfVC1ERTVMeUtCWmhFRFY?oc=5",
-        "tag": "女性成长 / 社群底气"
-      },
-      {
-        "title": "抢抓跨境电商机遇 培养巾帼电商人才——2026年“秦女子·巾帼电商能力提升”培训班圆满结业",
-        "original_title": "",
-        "summary": "各地妇联与平台合力推进女性跨境电商与数字经济能力培养，助力女性拓宽商业视野。",
-        "source": "澎湃新闻",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15OXV0aERPZ2FoR3l0NXl4UlB5ZWVLdXFSX29jMDlFdlU1azROX1lrcnBZMno1aHM2M2xKLXhaRGRqTTZVd0hiby1vVU1COXBtSFA0MEtjZWQyNHl3aVZOdw?oc=5",
-        "tag": "跨境电商 / 巾帼力量"
-      },
-      {
-        "title": "两年人数翻了近20倍，一个女性创业者联盟，正改写上海临港的生活质感",
-        "original_title": "",
-        "summary": "区域女性创业者社群规模爆发式增长，深度赋能当地商业与生活方式升级。",
-        "source": "搜狐网",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQangxOTN6ZWFzTXZfMHk5cDBBZEZsQjFET0NDTFBFWUNUYVpSQ2dJU1h0NWh3OHY0UjNUUkViTi1NdVlxT2pOSjMwUWJhV0pxamJTSUZFM1RZb2NLcVYtS2RGLWxQemZTQkM4bEpDcU00ZDFzN0cyaVpRaGpPUjhZVVRHaHZRdHZGLUtETQ?oc=5",
-        "tag": "女性社群 / 商业质感"
+        "tag": "女性联盟 / 创业韧性"
       }
     ],
     "health_aesthetics": [
       {
-        "title": "怕冷又爱上火，问题不止在阳虚！中医解读冬至温养的气血密码",
+        "title": "怕冷又爱上火？中医解读冬至后的气血密码",
         "original_title": "",
-        "summary": "结合小寒节气与气温骤降，解析冬季温阳祛寒与气血调养的正确打开方式。",
+        "summary": "针对冬季常见的‘虚假上火’现象，科普温养阳气与调理气血的正确方法。",
         "source": "新华网",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRY21oY0ZnR0doVHRLdU1NSkZGdFd4UXBpRU1jUzRnSWkxcW5DR05Lb2hLbVdrNEN2S19MdlFXNE1TOXoxVHpGZUFoXzg0eHlaam8tNnYtQU9TOWF4eUtmcHVDSHYtTTliTTBwQ2daYUVqY2xGSVBmcjhVWWFaUVk?oc=5",
-        "tag": "中医养生 / 气血温阳"
+        "tag": "气血调理 / 冬季养生"
       },
       {
-        "title": "过去多气血亏虚，如今扎堆湿阻气郁，膏方“量体裁衣”再升级",
+        "title": "杭州女子产后头痛十余年，中医调理显转机",
         "original_title": "",
-        "summary": "现代人群体质画像从单纯气血亏虚向湿阻气郁转变，中医调理方案与时俱进。",
-        "source": "上观新闻",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mbWhCOUR5S1g0eTFVNXZfOEdIbUxLV0tkLWJRMG96N3JPY0VpRUhDWEFPVEpZSVpjVWNjVV9SZTNaV3Y3NWdFc0hHaVZvUlF0NlhvczNGUE9vQQ?oc=5",
-        "tag": "体质调养 / 膏方升级"
-      },
-      {
-        "title": "名中医说｜年末“能量不足”，专家支招这样“充电”",
-        "original_title": "",
-        "summary": "针对年末职场人与高净值人群普遍的疲惫与能量透支，给出中医日常充电实用指南。",
-        "source": "温州新闻网",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55MGF1R003T1otTTVUYVNKbm41dzI0Vl9HQ0p2c0RvbEZPRHE2Yk83UmlXRk51RmFYbXJmb1oyeFNnNEVMX1NsTVpMWTQ5UDFqeHpRNG9FcHF3VzZaeEVxRkd0V2pYZTczM1B6Qw?oc=5",
-        "tag": "能量管理 / 中医调理"
-      },
-      {
-        "title": "Why a very early Alzheimer's jab trial is showing promise",
-        "summary": "早期阿尔茨海默病疫苗试验在减少tau蛋白方面展现积极进展，海外抗衰与脑健康研究备受瞩目。",
-        "source": "BBC Health",
-        "url": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-        "tag": "海外抗衰 / 前沿健康"
+        "summary": "典型案例分析，强调中医在解决长期慢性健康问题中的独特优势。",
+        "source": "搜狐网",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFI4XzFEWTZGTVlLUUhfSzlEczBtMGVPemM1bU54V0VXUW5HTFJXclBzNFhqb1JCbzVNSXlDZjUzTmpkd2M4Y1VOM2ZSQ25qcUk0REdST0FUcGkwa0dkcXJSa1MtN3ZndDBXclN6dnVkUER5NEJRNGNMR2dxQ3VYZkh4OGZxTnZWSFF1Mw?oc=5",
+        "tag": "产后修复 / 杭州本地"
       }
     ],
     "cn_hot": [
       {
         "title": "耗时三年拍下古诗词里的中国",
         "original_title": "",
-        "summary": "摄影师用三年镜头复刻古诗词意境，展现极致中式美学与人文山河。",
+        "summary": "视觉博主通过镜头还原古典意境，引发全网对中式美学的致敬。",
         "source": "小红书热榜",
         "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-        "tag": "中式美学 / 视觉人文"
+        "tag": "中式审美 / 视觉热点"
       },
       {
-        "title": "120秒听见中国向上的力量",
+        "title": "2026不扫兴，2027更尽兴",
         "original_title": "",
-        "summary": "全网跨年节点宏大叙事与正能量合集，展现奋斗者向上的时代脉搏。",
-        "source": "抖音热点 / 微博热搜",
-        "url": "https://www.douyin.com/search/120%E7%A7%92%E5%90%AC%E8%A7%81%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E5%8A%9B%E9%87%8F",
-        "tag": "时代向上 / 宏大叙事"
-      },
-      {
-        "title": "人民日报评李乃文批一些演员不如AI",
-        "original_title": "",
-        "summary": "文艺界与AI浪潮的碰撞引发主流媒体关注，探讨技术无法取代的人性温度。",
-        "source": "今日头条 / 百度热搜",
-        "url": "https://www.toutiao.com/trending/7723626194390368319/",
-        "tag": "AI与人性 / 行业观察"
-      },
-      {
-        "title": "原来古诗词里的河南真的存在",
-        "original_title": "",
-        "summary": "文旅与自然风光结合，展现传统文化在当代生活中的具象化呈现。",
-        "source": "小红书热榜",
-        "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-        "tag": "文旅审讯 / 古诗词"
+        "summary": "跨年之际，社交平台流行‘不扫兴’生活态度，强调情绪价值。",
+        "source": "抖音热点",
+        "url": "https://www.douyin.com/search/2026%E4%B8%8D%E6%89%AB%E5%85%B42027%E6%9B%B4%E5%B0%BD%E5%85%B4",
+        "tag": "跨年情绪 / 生活方式"
       }
     ],
     "global_biz_ai": [
       {
-        "title": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准",
+        "title": "公安部预警：银企直联遭AI攻击，请立即排查风险",
         "original_title": "",
-        "summary": "大模型商业化竞争白热化，安全红线与开发速度的平衡引发全球科技界深度反思。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2575007",
-        "tag": "AI安全 / 科技巨头"
-      },
-      {
-        "title": "防御预算“无上限”！全球银行业眼下头号任务：不惜代价防止AI网攻",
-        "original_title": "",
-        "summary": "全球金融巨头全面升级AI安全防御，网络安全成为下一轮IT支出的绝对核心。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2575082",
-        "tag": "金融AI / 信息安全"
-      },
-      {
-        "title": "SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮",
-        "original_title": "",
-        "summary": "前沿机构对明年AI基础设施与算力市场的深度复盘，预测行业洗牌与理性回归。",
+        "summary": "AI技术被用于金融诈骗与系统攻击，企业级安全防护亟待升级。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789043",
-        "tag": "AI资本 / 行业清算"
+        "url": "https://wallstreetcn.com/articles/3789120",
+        "tag": "AI安全 / 商业风险"
       },
       {
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "summary": "塞尔维亚学生主导的政治运动在总统选举中取得压倒性胜利，展现年轻一代对国家治理的深度参与。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-        "tag": "全球大选 / 青年力量"
+        "title": "OpenAI增长放缓，万亿美元IPO面临考验",
+        "original_title": "",
+        "summary": "由于收入缺口与增长瓶颈，AI巨头的估值逻辑正在经受市场审视。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789076",
+        "tag": "AI产业 / 资本市场"
       }
     ]
   },
